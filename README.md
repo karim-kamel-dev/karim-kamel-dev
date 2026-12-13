@@ -3,7 +3,7 @@
 I make things because I could not find them, or knew I could make a better one. No single niche:
 the pieces end up in the same place.
 
-Everything published here is open source. Most of it is an experiment that got far enough to
+Everything here is public and open source. Most of it is an experiment that got far enough to
 build, not a finished product, and each repository says plainly what it is, what works, what does
 not, and how to run it.
 
@@ -17,15 +17,15 @@ not, and how to run it.
 | [Kscan](https://github.com/karim-kamel-dev/Kscan) | An offline Android scanner for rooms, objects and faces, exporting GLB, OBJ, PLY and STL. | Experimental prototype |
 | [kk-scan](https://github.com/karim-kamel-dev/kk-scan) | A browser page that captures a scene with the phone camera and depth, and exports a mesh. [Live](https://karim-kamel-dev.github.io/kk-scan/) | Early prototype |
 | [kk-capture](https://github.com/karim-kamel-dev/kk-capture) | The first AR capture test page. Superseded by kube and kk-scan. | Archived |
-| K-Skcitch | GreaseSketch: draw 2D animation inside a 3D scene on Android, in the spirit of Blender's Grease Pencil. | Early version, not public yet |
-| Project-0 | AnimaStudio Pro: a first 2D animation studio attempt. | Abandoned prototype, not public yet |
+| [K-Skcitch](https://github.com/karim-kamel-dev/K-Skcitch) | GreaseSketch: draw 2D animation inside a 3D scene on Android, in the spirit of Blender's Grease Pencil. | Early version |
+| [Project-0](https://github.com/karim-kamel-dev/Project-0) | AnimaStudio Pro: a first 2D animation studio attempt. | Abandoned prototype |
 
 ## Phone tools
 
 | project | what it is | state |
 | --- | --- | --- |
-| termux-chat | Turns Termux into a chat: commands as messages, command buttons, a task list, and a local model helper on the loopback address. | In development, not public yet |
-| Jarvis-hub | An Android command centre that drives Termux, a local `llama-server`, a document library and an offline Arabic voice path. | Experimental, not public yet |
+| [termux-chat](https://github.com/karim-kamel-dev/termux-chat) | Turns Termux into a chat: commands as messages, command buttons, a task list, and a local model helper on the loopback address. | In development |
+| [Jarvis-hub](https://github.com/karim-kamel-dev/Jarvis-hub) | An Android command centre that drives Termux, a local `llama-server`, a document library and an offline Arabic voice path. | Experimental |
 | [k-cast](https://github.com/karim-kamel-dev/k-cast) | Shows one Android phone's screen on another over Wi-Fi, for filming with a phone camera. | Working, v0.1.0 |
 | [life-dashboard-app](https://github.com/karim-kamel-dev/life-dashboard-app) | An offline Android app to log your day and see your own patterns. [Development repo](https://github.com/karim-kamel-dev/life-dashboard) | Early preview |
 
