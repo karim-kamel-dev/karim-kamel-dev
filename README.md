@@ -1,16 +1,40 @@
 ![Karim Kamel: I connect dots. Drawing, animation, 3D, film, electronics and code.](banner.svg)
 
-I make things because I could not find them, or knew I could make a better one. No single niche: the pieces end up in the same place.
+I make things because I could not find them, or knew I could make a better one. No single niche:
+the pieces end up in the same place.
 
-## What I'm building
+Everything published here is open source. Most of it is an experiment that got far enough to
+build, not a finished product, and each repository says plainly what it is, what works, what does
+not, and how to run it.
 
-**kk studio**  
-A 2D animation studio for Android. *In development.*
+## 3D and animation
 
-**K-Skcitch** (GreaseSketch)  
-Draw 2D inside a 3D scene, on a phone, in the spirit of Grease Pencil. *Early version.*
+| project | what it is | state |
+| --- | --- | --- |
+| [kube](https://github.com/karim-kamel-dev/kube) | A 3D scene builder and modeller in the browser, built for a phone: rooms, objects, lights, cameras, Blender-style edit tools and sculpt mode. [Live](https://karim-kamel-dev.github.io/kube/) | Experimental, in active work |
+| [kk-sculpt](https://github.com/karim-kamel-dev/kk-sculpt) | A 3D sculpting app in one HTML file, no dependencies. | Experimental |
+| [kk-sculpt-demo](https://github.com/karim-kamel-dev/kk-sculpt-demo) | The test build of kk sculpt, published so it can be opened on a phone. [Live](https://karim-kamel-dev.github.io/kk-sculpt-demo/) | Demo build |
+| [Kscan](https://github.com/karim-kamel-dev/Kscan) | An offline Android scanner for rooms, objects and faces, exporting GLB, OBJ, PLY and STL. | Experimental prototype |
+| [kk-scan](https://github.com/karim-kamel-dev/kk-scan) | A browser page that captures a scene with the phone camera and depth, and exports a mesh. [Live](https://karim-kamel-dev.github.io/kk-scan/) | Early prototype |
+| [kk-capture](https://github.com/karim-kamel-dev/kk-capture) | The first AR capture test page. Superseded by kube and kk-scan. | Archived |
+| K-Skcitch | GreaseSketch: draw 2D animation inside a 3D scene on Android, in the spirit of Blender's Grease Pencil. | Early version, not public yet |
+| Project-0 | AnimaStudio Pro: a first 2D animation studio attempt. | Abandoned prototype, not public yet |
 
-**Termux Chat**  
-A minimal black, chat-style interface for Termux, with command buttons. *In development.*
+## Phone tools
 
-*Projects will get their own pages here as they are published.*
+| project | what it is | state |
+| --- | --- | --- |
+| termux-chat | Turns Termux into a chat: commands as messages, command buttons, a task list, and a local model helper on the loopback address. | In development, not public yet |
+| Jarvis-hub | An Android command centre that drives Termux, a local `llama-server`, a document library and an offline Arabic voice path. | Experimental, not public yet |
+| [k-cast](https://github.com/karim-kamel-dev/k-cast) | Shows one Android phone's screen on another over Wi-Fi, for filming with a phone camera. | Working, v0.1.0 |
+| [life-dashboard-app](https://github.com/karim-kamel-dev/life-dashboard-app) | An offline Android app to log your day and see your own patterns. [Development repo](https://github.com/karim-kamel-dev/life-dashboard) | Early preview |
+
+## How I work
+
+Each repository has a README that states its status, what it can and cannot do, and how to run it.
+Where the steps are long, they are in a separate `HOW-TO-RUN.md`. The licences are MIT unless a
+repository says otherwise, and third-party assets keep their own licences, listed where they are
+used.
+
+Notes on what is unfinished live next to the code, with numbers where I have them. I would rather
+a gap be written down than hidden.
