@@ -7,7 +7,18 @@ Everything here is public and open source. Most of it is an experiment that got 
 build, not a finished product, and each repository says plainly what it is, what works, what does
 not, and how to run it.
 
-## 3D and animation
+## Try them now
+
+Nothing to install: these run in a phone browser.
+
+| demo | what it does |
+| --- | --- |
+| [kube](https://karim-kamel-dev.github.io/kube/) | Build a room at its real size, place objects, lights and cameras, then model and sculpt. |
+| [skreen](https://karim-kamel-dev.github.io/kk-matte/) | Cut a person out of a video without a green screen, on the device. |
+| [kk-sculpt](https://karim-kamel-dev.github.io/kk-sculpt-demo/) | Sculpt a mesh with brushes, dynamic topology and masking. |
+| [kk-scan](https://karim-kamel-dev.github.io/kk-scan/) | Capture a scene with the phone camera and depth, then export a mesh. |
+
+## 3D, animation and video
 
 | project | what it is | state |
 | --- | --- | --- |
@@ -19,6 +30,7 @@ not, and how to run it.
 | [kk-capture](https://github.com/karim-kamel-dev/kk-capture) | The first AR capture test page. Superseded by kube and kk-scan. | Archived |
 | [K-Skcitch](https://github.com/karim-kamel-dev/K-Skcitch) | GreaseSketch: draw 2D animation inside a 3D scene on Android, in the spirit of Blender's Grease Pencil. | Early version |
 | [Project-0](https://github.com/karim-kamel-dev/Project-0) | AnimaStudio Pro: a first 2D animation studio attempt. | Abandoned prototype |
+| [skreen](https://github.com/karim-kamel-dev/kk-matte) | Offline video matting in the browser: a clean cutout of a person from any video, no green screen, no upload. [Live](https://karim-kamel-dev.github.io/kk-matte/) | New, working |
 
 ## Phone tools
 
