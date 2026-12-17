@@ -41,6 +41,13 @@ Nothing to install: these run in a phone browser.
 | [k-cast](https://github.com/karim-kamel-dev/k-cast) | Shows one Android phone's screen on another over Wi-Fi, for filming with a phone camera. | Working, v0.1.0 |
 | [life-dashboard-app](https://github.com/karim-kamel-dev/life-dashboard-app) | An offline Android app to log your day and see your own patterns. [Development repo](https://github.com/karim-kamel-dev/life-dashboard) | Early preview |
 
+## Music and audio
+
+| project | what it is | state |
+| --- | --- | --- |
+| [vocal-room](https://github.com/karim-kamel-dev/vocal-room) | An offline vocal recorder for Android: record one take, shape it with effects and mastering, sing over a backing track, save one WAV. | Trial 0.2.0, in testing |
+| [piano-room](https://github.com/karim-kamel-dev/piano-room) | An offline instrument for Android: six sampled sounds on wide keys, ready chords for the key, record and save a WAV. | Trial 0.5.0, in testing |
+
 ## How I work
 
 Each repository has a README that states its status, what it can and cannot do, and how to run it.
